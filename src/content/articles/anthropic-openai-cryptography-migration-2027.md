@@ -1,8 +1,8 @@
 ---
 title: OpenAI 与 Anthropic 披露密码学弱点！迁移目标提至 2027 年上半年
 description: >-
-  两家实验室发现了部分现用密码技术的数学弱点。联合声明称，NIST 后量子标准的安全判断维持原状。两家公司的新迁移目标为 2027
-  年上半年，关键系统的完成期限更早。
+  两家实验室发现现用密码技术的数学弱点，迁移目标为 2027 年上半年。Matt Huang 的判断把讨论带到椭圆曲线签名。Tempo 公布 2027
+  年第一季度的迁移目标，比特币社区已有相关草案。
 slug: anthropic-openai-cryptography-migration-2027
 publishedAtCST: '2026-12-06T02:04:17+08:00'
 language: zh
@@ -19,6 +19,8 @@ OpenAI 和 Anthropic 的 12 月 5 日联合声明披露了两组研究发现。�
 **两家公司给出的迁移目标是 2027 年上半年，关键系统的完成期限更早。原计划的时间尺度是数年。**
 
 声明对公众风险的判断是「无即时威胁」。两家公司称，受影响的弱点属于现用密码技术的底层数学，NIST 后量子密码标准所依赖的数学原理与这些弱点无关。风险评估与工程计划指向同一个问题。现有保护的有效期能覆盖迁移所需的时间吗？
+
+> **12 月 6 日补充**　Matt Huang 的解读、Tempo 的后量子路线图与比特币的签名迁移。
 
 ## 两份联合声明，两条信息
 
@@ -38,6 +40,16 @@ NIST 的 12 月 3 日声明表达了对现行后量子标准安全性的信心�
 
 后量子标准的名称来自量子计算威胁。AI 参与的密码分析研究给这次迁移增加了时间压力。数学研究的进展有自己的节奏，互联网基础设施的更新时间表取决于供应商和部署周期。**研究团队的报告记录了发现，迁移项目的进度取决于多代设备和服务的更新。**
 
+## Matt Huang 的解读指向椭圆曲线签名
+
+Paradigm 联合创始人 Matt Huang 引用了两家实验室的声明。他根据自己掌握的信息判断，椭圆曲线密码学（ECC）面临新的理论攻击。这类研究的计算模型是经典计算。他认为研究范围涉及多条曲线，实际可行性取决于后续进展。**这些判断来自 Huang。联合声明的公开内容缺少受影响的算法、曲线和计算成本。** [Matt Huang 原帖](https://x.com/matthuang/status/2129274509308088643) · [OpenAI 发布的联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography/)
+
+这对公链意味着什么？以比特币为例，数字签名用来证明一笔支出获得了授权。比特币安全联盟的 12 月 3 日声明称，公开记录缺少可实际攻破比特币签名所用曲线的结果。比特币的 BIP 361 提出了后量子迁移与旧签名退役方案，文件状态是草案。旧钱包如何迁移、节点何时支持新签名、旧签名何时退出，属于协议和生态的共同决策。 [比特币安全联盟声明](https://x.com/BTCconsortium/status/2128559616460194182) · [BIP 361 草案](https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki)
+
+**Tempo 的官方目标是 2027 年第一季度末。** 公告列出账户交易签名、Tempo Zones 的存入加密和共识层验证者签名三项工程。账户路线图包含可配置账户与后量子签名支持，目标是签名密钥可换，账户地址保留。以太坊基金会的路线图覆盖账户、验证者和其他协议层，核心协议升级属于分阶段计划。两条链的期限对应各自的工程范围。 [Tempo 官方公告](https://tempo.com/blog/tempo-is-going-post-quantum/) · [以太坊基金会的后量子路线图](https://pq.ethereum.org/)
+
+Huang 的一项建议是保留**密码敏捷性**。这个词指的是系统更换算法的能力，前提是保护业务运行和安全。账户支持更换签名规则，钱包和节点有兼容期，旧方案有明确退役条件，都是这种能力的一部分。后量子迁移是这套升级过程的一次检验。后续的算法更换依赖同一种能力。 [Matt Huang 原帖](https://x.com/matthuang/status/2129274509308088643) · [NIST 关于密码敏捷性的说明](https://csrc.nist.gov/pubs/cswp/39/upd1/considerations-for-achieving-crypto-agility/final)
+
 ## 一次换算法，为什么会变成跨公司的工程？
 
 浏览器与网站的安全连接依赖两项任务。浏览器和网站建立通信用的密钥。浏览器验证网站的身份。网站证书、服务器、网关和企业设备的全面迁移，依赖各方的支持范围和交付时间。
@@ -50,14 +62,14 @@ Cloudflare 的计划给出了一个具体例子。它的原定目标是 2029 年
 
 ## 2027 年上半年是谁的期限？
 
-**2027 年上半年是 OpenAI 和 Anthropic 自家系统的迁移目标。** Cloudflare 的 2027 年目标覆盖它的产品和内部基础设施。各家公司的依赖清单和交付周期决定各自的进度表。
+**2027 年上半年是 OpenAI 和 Anthropic 自家系统的迁移目标。** Cloudflare 的 2027 年目标覆盖它的产品和内部基础设施。Tempo 第一季度末的目标覆盖自家协议。各项目的依赖清单和交付周期决定各自的进度表。
 
 两家公司给出了交付时间。这个承诺的成色取决于公开的迁移范围。哪些连接完成了密钥升级？哪些服务完成了身份验证升级？哪些设备需要替换，哪些服务依赖供应商的更新？
 
 ## 参考资料
 
 - [Anthropic 与 OpenAI 关于密码学进展的联合声明](https://www.anthropic.com/news/joint-statement-cryptography)
-- [八家科技公司的后量子迁移声明](https://openai.com/index/joint-statement-post-quantum-cryptography/)
 - [NIST 对近期密码学研究的安全评估](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security)
-- [NSA 后量子迁移建议](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
 - [Cloudflare 的 2027 年迁移计划](https://blog.cloudflare.com/project-quantum-leap/)
+- [Matt Huang 对联合声明的解读](https://x.com/matthuang/status/2129274509308088643)
+- [Tempo 的 2027 年第一季度迁移计划](https://tempo.com/blog/tempo-is-going-post-quantum/)
