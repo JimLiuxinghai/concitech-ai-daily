@@ -1,0 +1,78 @@
+name: Concitech publication
+on:
+  push:
+    branches: ['publish/site/**', 'publish/both/**']
+permissions:
+  contents: read
+concurrency:
+  group: publication-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    outputs:
+      mode: ${{ steps.stage.outputs.mode }}
+      kind: ${{ steps.stage.outputs.kind }}
+      id: ${{ steps.stage.outputs.id }}
+      revision: ${{ steps.push.outputs.revision }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - id: stage
+        run: node scripts/promote.mjs
+      - run: npm ci --no-audit --no-fund && npm run build
+      - id: push
+        env:
+          KIND: ${{ steps.stage.outputs.kind }}
+          KEY: ${{ steps.stage.outputs.id }}
+        run: |
+          node scripts/channel.mjs check "$KIND" "$KEY"
+          git push origin HEAD:main
+          echo "revision=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  verify:
+    needs: promote
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.promote.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - run: npm ci --no-audit --no-fund && npm run build
+      - run: node scripts/channel.mjs live "${{ needs.promote.outputs.kind }}" "${{ needs.promote.outputs.id }}"
+  wechat:
+    needs: promote
+    if: needs.promote.outputs.mode == 'both'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    environment: wechat
+    concurrency: wechat-${{ needs.promote.outputs.kind }}-${{ needs.promote.outputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.promote.outputs.revision }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --no-audit --no-fund && npm run build
+      - name: Save WeChat draft via fixed egress
+        env:
+          WECHAT_APP_ID: ${{ secrets.WECHAT_APP_ID }}
+          WECHAT_APP_SECRET: ${{ secrets.WECHAT_APP_SECRET }}
+          HTTPS_PROXY: ${{ secrets.WECHAT_HTTPS_PROXY }}
+          NODE_USE_ENV_PROXY: '1'
+        run: |
+          test -n "$HTTPS_PROXY" || { echo "::error::Configure WECHAT_HTTPS_PROXY with a WeChat allowlisted fixed exit IP"; exit 1; }
+          node scripts/channel.mjs wechat "${{ needs.promote.outputs.kind }}" "${{ needs.promote.outputs.id }}"
