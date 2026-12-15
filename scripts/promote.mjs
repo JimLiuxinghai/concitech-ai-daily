@@ -9,7 +9,7 @@ const {
 } = process.env;
 const [, mode, kind, id] =
   ref.match(
-    /^publish\/(site|both)\/(daily|article)\/([a-z0-9-]+)\/[a-f0-9-]+$/,
+    /^publish\/(site)\/(daily|article)\/([a-z0-9-]+)\/[a-f0-9-]+$/,
   ) || [];
 assert(id);
 const daily = kind === "daily";
