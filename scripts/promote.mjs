@@ -27,9 +27,18 @@ git("merge-base", "--is-ancestor", sha + "^", "HEAD");
 const changes = git("diff", "--no-renames", "--name-only", "-z", sha + "^", sha)
   .split("\0")
   .filter(Boolean);
+const figures = new Set();
+if (daily && changes.length) {
+  const pages = [0, 2].map(i => git("show", sha + ":" + required[i]));
+  for (const f of changes) {
+    if (!new RegExp("^public/covers/" + id + "-fig-[1-9][0-9]*[.]webp$").test(f)) continue;
+    assert(pages.every(page => page.includes("](" + f.slice(6) + ")")), f);
+    figures.add(f);
+  }
+}
 for (const f of changes) {
   assert(
-    required.includes(f) ||
+    required.includes(f) || figures.has(f) ||
       (!daily &&
         new RegExp(
           "^public/article-images/" + id + "/[a-zA-Z0-9_-]+[.]webp$",
@@ -47,6 +56,7 @@ if (exists.length) {
     assert.equal(git("ls-tree", "HEAD", "--", f), git("ls-tree", sha, "--", f));
 } else {
   assert(changes.length);
+  for (const f of figures) assert(!git("ls-tree", "HEAD", "--", f));
   git("restore", "--source=" + sha, "--staged", "--worktree", "--", ...changes);
   git("diff", "--cached", "--check");
   git(
