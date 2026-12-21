@@ -69,6 +69,11 @@ const structuredData = {
       <div class="prose"><Content /></div>
     </div>
 
+    <aside class="shell" style="margin-top:3rem;border-top:1px solid var(--ink);padding-top:1rem">
+      <a href="https://concitech.org/?utm_source=ai&utm_medium=referral&utm_campaign=daily#weekly" hreflang="zh">
+        {isZh ? '最近两组日报都在写什么？对比 14 期标题，展开查看原文 →' : 'Compare 14 editions in the Chinese technical digest →'}
+      </a>
+    </aside>
     <footer class="edition-footer shell">
       <p>{isZh ? '本期内容由 Concitech AI 编辑部借助自动化工具聚合、筛选和翻译，并经规则校验后发布。发现错误？' : 'This edition was aggregated, selected and translated with automation, then checked against our publishing rules.'}</p>
       <a class="button" href={isZh ? '/contact/' : '/en/contact/'}>{isZh ? '提交纠错' : 'Submit a correction'} →</a>

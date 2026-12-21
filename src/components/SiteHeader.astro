@@ -17,6 +17,7 @@ const isZh = language === 'zh';
       <span class="name">{isZh ? 'Concitech AI 日报' : 'Concitech AI Daily'}</span>
     </a>
     <nav aria-label={isZh ? '主导航' : 'Main navigation'}>
+      {isZh && <a href="https://concitech.org/?utm_source=ai&utm_medium=referral&utm_campaign=nav">技术周报</a>}
       {isZh && <a href="/articles/">长文</a>}
       <a href={isZh ? '/archive/' : '/en/archive/'}>{isZh ? '归档' : 'Archive'}</a>
       <a href={isZh ? '/about/' : '/en/about/'}>{isZh ? '关于' : 'About'}</a>
