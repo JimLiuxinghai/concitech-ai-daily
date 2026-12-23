@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import GuideLink from '../../../components/GuideLink.astro';
+const title = 'Gemini Computer Use with Cua Driver';
+const description = 'Compare Antigravity MCP with a custom Gemini Interactions API loop, and learn how to check whether background clicks preserve keyboard focus.';
+---
+<BaseLayout {title} {description} language="en" canonicalPath="/en/articles/gemini-cua-driver-computer-use/" alternatePath="/articles/gemini-cua-driver-computer-use/">
+  <article>
+    <header class="article-head shell">
+      <p class="eyebrow">Concitech AI · Developer guide</p>
+      <h1>{title}</h1>
+      <p class="description">{description}</p>
+      <a href="/articles/gemini-cua-driver-computer-use/" hreflang="zh-CN">阅读中文原文 →</a>
+    </header>
+    <div class="shell">
+      <div class="prose" style="max-width:44rem;margin:auto">
+        <h2>Can you keep typing while Gemini clicks?</h2>
+        <p>Sometimes. In the <a href="https://aistudio.google.com/learn/partner-cua-computer-use-gemini">Google AI Studio walkthrough</a>, Gemini chooses an action and Cua Driver directs it to a particular window. Whether your editor keeps keyboard focus depends on the operating system, the target app and the specific control.</p>
+        <h2>Choose an integration</h2>
+        <p>For a first test, follow the <a href="https://cua.ai/docs/cua-driver/guides/gemini">Cua setup guide</a> to register Cua Driver as a local MCP server in Antigravity. On macOS, review the Accessibility and Screen Recording permissions before granting access. Check that the server is available and name the target window explicitly in your request.</p>
+        <p>For tighter control, connect the Cua Driver SDK to the Gemini Interactions API. Expose only the actions the task requires. When Gemini requests a tool call, validate the window and arguments, run the action, and return the result with an updated view. Stop when you observe the expected state or reach a preset step limit.</p>
+        <h2>Test focus with two disposable documents</h2>
+        <p>Open a scratch document in the foreground and a second app with a sample list in the background. Ask the agent to expand one collapsed list item while you type a short phrase in the document. Check both windows. Did the list expand? Did the entire phrase land in the document? A successful click alone answers only the first question.</p>
+        <p>If the list changes, read the window again before choosing another item. An element identifier from the old accessibility tree may be stale. For coordinate-based clicks, use a current screenshot of the target window. Stop if a dialog appears or focus shifts unexpectedly.</p>
+        <p>This test is a suggested diagnostic. The <a href="https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/concepts/how-cua-driver-works.mdx">driver documentation</a> explains how accessibility elements and screenshots inform targeting.</p>
+      </div>
+    </div>
+    <GuideLink title="MCP" campaign="longread" isZh={false} />
+  </article>
+</BaseLayout>

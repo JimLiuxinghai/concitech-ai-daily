@@ -1,0 +1,18 @@
+---
+const { title, campaign, isZh = true } = Astro.props;
+const guides = [
+  { pattern: /Claude Code/i, slug: 'claude-code', name: 'Claude Code' },
+  { pattern: /Codex/i, slug: 'codex', name: 'Codex' },
+  { pattern: /DeepSeek/i, slug: 'deepseek', name: 'DeepSeek' },
+  { pattern: /MCP/i, slug: 'mcp', name: 'MCP' },
+  { pattern: /agent|智能体/i, slug: 'agents', name: 'AI Agent' },
+];
+const guide = guides.find(item => item.pattern.test(title));
+const path = guide ? '/topics/' + guide.slug : '/weekly';
+const label = guide
+  ? (isZh ? guide.name + ' 开发实践与相关阅读' : guide.name + ' developer guide (Chinese)')
+  : (isZh ? '按周回看 AI 日报与同期技术文章' : 'Weekly AI archive (Chinese)');
+---
+<aside class="shell" style="margin-top:3rem;border-top:1px solid var(--ink);padding-top:1rem">
+  <a href={`https://concitech.org${path}?utm_source=ai&utm_medium=referral&utm_campaign=${campaign}`} hreflang="zh">{label} →</a>
+</aside>

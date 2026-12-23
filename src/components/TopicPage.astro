@@ -12,7 +12,7 @@ const canonicalPath = `${isZh ? '' : '/en'}/topics/${category}/`;
 const alternatePath = `${isZh ? '/en' : ''}/topics/${category}/`;
 ---
 
-<BaseLayout title={label} description={isZh ? `Concitech AI 日报中与${label}有关的每日编辑摘要。` : `Daily Concitech AI editorial briefings related to ${label}.`} {language} {canonicalPath} {alternatePath}>
+<BaseLayout title={category === 'models' ? (isZh ? 'AI 大模型发布、评测与能力更新' : 'AI Model Releases, Benchmarks and Updates') : (isZh ? label + '动态与 AI 日报归档' : label + ' News and AI Briefings')} description={isZh ? `按日期浏览${label}相关的 AI 日报，查看每期重点、编辑解读和原始资料链接。` : `Browse daily AI briefings covering ${label}, with editorial summaries and links to the original sources.`} {language} {canonicalPath} {alternatePath}>
   <header class="page-header shell">
     <div><p class="eyebrow">Desk {CATEGORIES[category].index}</p><h1>{label}</h1></div>
     <p class="deck">{isZh ? `共 ${entries.length} 期日报涉及这个主题。` : `${entries.length} editions touch this desk.`}</p>

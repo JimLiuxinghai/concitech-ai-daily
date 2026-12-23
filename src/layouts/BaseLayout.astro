@@ -45,6 +45,7 @@ const structuredDataJson = structuredData ? JSON.stringify(structuredData).repla
     <meta name="description" content={description} />
     <meta name="theme-color" content="#f4f0e7" />
     <link rel="canonical" href={canonical} />
+    {alternate && <link rel="alternate" hreflang={language === 'zh' ? 'zh-CN' : 'en'} href={canonical} />}
     {alternate && <link rel="alternate" hreflang={language === 'zh' ? 'en' : 'zh-CN'} href={alternate} />}
     {alternate && <link rel="alternate" hreflang="x-default" href={language === 'zh' ? canonical : alternate} />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />

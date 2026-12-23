@@ -14,6 +14,7 @@ export async function GET() {
   const paths = [
     ...fixed.map((path) => `/${path}`),
     '/articles/',
+    '/en/articles/gemini-cua-driver-computer-use/',
     ...fixed.map((path) => `/en/${path}`),
     ...CATEGORY_IDS.flatMap((id) => [`/topics/${id}/`, `/en/topics/${id}/`]),
     ...entries.map((entry) => editionPath(entry.data.language, entry.data.datePT)),

@@ -4,8 +4,8 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getArticles } from '../../lib/content';
 
 const articles = await getArticles();
-const title = '深度长文｜Concitech AI';
-const description = 'JimLiu 的 AI、Agent、模型、开发工具与前沿科技深度分析归档。';
+const title = 'AI 深度长文｜大模型、编程智能体与开发工具实测 · Concitech AI';
+const description = '阅读 JimLiu 的技术长文，比较 DeepSeek Harness 与 Pi，了解 Claude Code、Codex 和 Gemini 的使用场景、工具接入与工程取舍。';
 ---
 
 <BaseLayout {title} {description} language="zh" canonicalPath="/articles/">
