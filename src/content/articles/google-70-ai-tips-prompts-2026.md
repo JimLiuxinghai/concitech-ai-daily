@@ -1,7 +1,7 @@
 ---
 title: 谷歌年底放出70条AI用法：提示词直接可抄，多款新代理卡在美区与会员
 description: >-
-  12月23日，谷歌官方X账号汇总2026年70条Gemini与搜索AI用法，附带求职简历、查订阅和做行程的现成英文提示词。本文拆解可落地的办公与编程模板，核对原链接标明的地区与订阅门槛，文末附70条逐条中文对照。
+  12月23日，谷歌官方X账号汇总2026年70条Gemini与搜索AI用法，附带求职简历、查订阅和做行程的现成英文提示词。本文拆解可落地的办公与编程模板，核对原链接标明的地区与订阅门槛，文末附70条逐条中文说明，其中22条把谷歌的英文提示词放进灰框，长按可整段复制。
 slug: google-70-ai-tips-prompts-2026
 publishedAtCST: '2026-12-24T04:22:18+08:00'
 language: zh
@@ -23,15 +23,19 @@ draft: false
 
 比如第1条把零散经历改写成简历要点。提示词要求AI充当简历写手，用强动词开头、量化成果并适配目标岗位，下划线处填目标职位：
 
-> Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.
+```
+Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.
+```
 
 第36条用来翻出遗忘的续费账单。在Gmail侧栏打开Gemini，输入下面这句提示词，它会扫描近6个月收据，按服务、月费和续订日期列出清单：
 
-> Find all recurring subscription receipts in my Gmail from the last 6 months. List the service, the monthly cost and the next renewal date.
+```
+Find all recurring subscription receipts in my Gmail from the last 6 months. List the service, the monthly cost and the next renewal date.
+```
 
 挑礼物、做旅行预算和清冰箱用的是同一写法：写死金额上限、人数和天数。第38条限定“预算100美元以内、给热爱户外的父亲挑5个创意礼物”，第54条限定“每天350美元预算、对比独自静修与背包穷游两种方案”。
 
-条件写得越死，结果越具体。清单里其他带原句的条目，提示词都按同样方式附在文末附录，可以直接复制。
+条件写得越死，结果越具体。谷歌给出英文原句的条目共22条，正文没展开的都收在文末附录的灰框里，长按可整段复制。
 
 在桌面端，清单还列出4个不用记提示词的入口：
 
@@ -103,78 +107,242 @@ draft: false
 
 ## 附：70条用法全清单
 
-按原文编号逐条列出中文说明。引号里的英文句子是谷歌给出的原始提示词，可直接复制。
+按谷歌原文编号逐条列出。灰框里是谷歌给出的英文提示词，去掉外层引号后照录原句，手机上长按灰框可整段复制；没有灰框的条目，原文只给了操作步骤。方括号和下划线是留给你替换的位置。
 
-1. **简历要点改写**——在 Gemini 应用里贴入原始经历和目标岗位描述，收紧动词、量化成果。
-2. **Workspace 语音功能**——在 Gmail、Google Docs 和 Google Keep 里口述起草、抓取收件箱要点。
-3. **Meet 实时语音翻译**——由 Gemini 4 Live Translate 驱动，会议中支持 63 种语言的任意互译，可按个人语言开启口译音轨和字幕。
-4. **Sheets 批量填表**——`Fill with Gemini` 与 `=AI` 函数单次最多处理 3,000 个单元格，附单元格级网页来源引用。
-5. **Docs 与 Drive 原生 Markdown**——直接预览、编辑、协作 `.md` 文件，保留实时批注与版本历史。
-6. **Chrome 桌面版 Skills**——把 Gemini in Chrome 聊天历史里的常用提示词存成一键技能，输入 `/` 或点 `+` 复跑。
-7. **Gmail 自然语言搜索**——在搜索栏直接提问，长邮件线程可生成 AI 摘要，面向个人 Gmail 账号。
-8. **Meet 会后收尾**——“Take notes for me”默认输出一页 Quick notes，会后一键起草跟进邮件、把待办同步到 Google Tasks。
-9. **Google Vids 视频**——由 Omni 1.2 Flash 驱动，生成更长的 AI 视频并支持 1080p 放大；到 2027 年 1 月 31 日，每月 AI 视频额度从 4 个提到 25 个。
-10. **Gemini notebooks**——在 Gemini 应用侧栏新建 notebook，把历史对话、PDF 和学习笔记收进同一个项目空间。
-11. **迁移聊天历史**——在 Gemini import settings 复制内置偏好提示词到旧 AI 助手，再上传导出的 ZIP 包。
-12. **Gemini Live 摄像头**——对着说明书或报错灯号提问，可共享屏幕，也能把眼前商品整理成 Doc 或 Sheet。
-13. **Gemini Live 听简报**——问“What emails and events do I need to know about today?”听当天邮件与日程摘要，也可语音搜索、归档、删除邮件。
-14. **Pixel 主屏生成小组件**——长按主屏选 Widgets 再选 Create，描述想要的月度支出追踪、旅行倒计时等小组件。
-15. **Chrome 里 auto browse**——把订车位、改定期订单、规划假期这类多步网页任务交给它，敏感步骤会先要你确认。
-16. **Gemini Agent 标签页**——左侧菜单的新 Agent 标签把快问、长期计划和后台跑腿放进同一个连续对话，重要操作可语音或一键批准。
-17. **Rambler 去口癖**——回复短信或邮件时自动去掉“um”等填充词，把话整理成通顺消息；限 Pixel 10、Pixel 11 与 motorola signature 27。
-18. **Search Live**——在 Google 应用点搜索栏下的 Live 图标实时语音对话，开摄像头可把步骤和附近店铺列到屏幕上。
-19. **AI Mode 持续追踪**——告诉它盯什么，比如难买的票、周末活动或降价，有变化时在 Google 应用推提醒。
-20. **Gemini Canvas**——把课堂 PDF 转抽认卡、把表格变报价计算器，或在对话旁直接改文案语气。
-21. **Gemini Notebook 录音**——手机端录音记讲座，笔记与来源放在一起，可随时引用和编辑。
-22. **Gemini Notebook 做课件**——把上传的资料转成幻灯片或有旁白的视频概览，渲染前可改大纲和视觉风格。
-23. **交互式 3D 模型**——让 Gemini 把月相、分子结构或物理过程做成可旋转的交互模型。
-24. **Search 出题自测**——生成带解析的互动练习，例如“create a quiz with the most commonly tested vocab words to help me prep for the SAT”。
-25. **Circle to Search 多物体提问**——在安卓屏上圈出多个物体，一次问“what are all these fish, and how do they coexist?”。
-26. **Google 翻译练口语**——在翻译应用点 practice 设定水平和目标，发音练习限美国与印度安卓端，支持英语、西班牙语和印地语。
-27. **Google Antigravity**——桌面端与 CLI 用新 Gemini 模型开发，远程代理在云端虚拟机独立跑任务，`/swarm` 协调多个并行代理。
-28. **草图变应用**——手绘草图拍照上传 Gemini 应用，选 Canvas，用“Can you code this app?”生成可交互网页应用。
-29. **Google AI Studio**——把提示词变成可上线应用，内置 Firebase 接数据库和鉴权；可用 Kotlin 与 Jetpack Compose 做原生安卓应用并在浏览器模拟器预览。
-30. **Project Genie**——用一段感官描述或一张照片生成可探索的世界，先用 Nano Banana 3 微调场景与角色。
-31. **Gemini Docs MCP + Agent Skills**——把编码代理连到实时 API 文档并注入当前 SDK 实践，4月评测通过率 96.3%，每条正确答案 token 少 63%。
-32. **Gemini API 文件切片**——传入 PDF、Office 文档、音频或视频后只请求需要的页码、标签页、片段和图层，按检查部分计费。
-33. **Gemma 4 本地运行**——Apache 2.0 协议，E2B/E4B 跑在手机与树莓派，12B 需 16 GB 显存或统一内存，量化版 26B MoE 与 31B 面向消费级显卡。
-34. **Personal Intelligence**——自愿接入 Wallet、Drive 和 Photos 后，Gemini 与搜索 AI 模式可给出与个人财务、报税资料相关的回答。
-35. **Chrome 侧栏 Gemini**——点工具栏 Ask Gemini 图标，总结长页面步骤、比较商品或对照退货条款里的费用与期限。
-36. **Gmail 查订阅**——在 Gmail 侧栏让 Gemini 找出自动扣费的服务，提示词见正文。
-37. **Google Lens 逛二手**——拍下二手衣物问“What decade is this sweater from?”或“Can you tell me more about this designer?”。
-38. **预算内挑礼物**——给出对象描述、两三个爱好和金额上限，例如“Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.”。
-39. **Universal Cart**——把不同零售商看中的商品存进一个购物车，接收降价、补货和优惠码提醒，结账前用 Google Wallet 挑权益最好的卡。
-40. **Price Insights**——点开商品看跨店比价和当前价位判断，可开启 Track price 或让 Google 在降价时通知你。
-41. **Continued Conversation**——在 Google Home 应用打开后，Gemini for Home 接着上文回答，不必重复喊“Hey Google”，例如问完新闻再说“Tell me more about the second story.”。
-42. **AI Mode 换软装**——上传房间照片问家具、墙色和布局建议，例如“Based on my living room, what kind of couch would you recommend? The wall is 84 inches wide.”。
-43. **Gemini 造型师**——上传本人照片和看中衣物的截图，先看整套搭配效果，再让它换颜色。
-44. **Google Photos 数字衣橱**——自动把旧照片里的衣服编成衣橱，按品类筛选、拼搭配板，点“Try it on”虚拟试穿。
-45. **厨房救急**——问食材替代品或剩菜改造，提示词：“I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes.”
-46. **Google Health Coach**——结合目标、日常、器械和伤病给健身睡眠建议，并随计划调整；需 Google Health Premium 订阅，配合 Pixel Watch、Fitbit 或第三方设备。
-47. **YouTube 与 Ask Music**——按心情定制 YouTube 首页信息流，Ask YouTube 可生成每周播客摘要，Ask Music 推新歌。
-48. **AI Mode Canvas 排行程**——在 AI Mode 的加号菜单选 Canvas，写出同行人、预算、节奏和宠物友好需求，得到含航班、酒店和每日站点的草稿。
-49. **Intelligent Eyewear**——长按镜腿触控板说“start live translation”听 70 多种语言翻译，也可语音设目的地听 Google 地图导航。
-50. **Google Flights 的 Flight Deals**——日期或目的地灵活时，描述想要的旅行，例如“week-long trip this winter to a city with great food, nonstop only.”。
-51. **Ask Maps**——问“Is there a public tennis court with lights on that I can play at tonight?”这类实时问题，出发前看到天气与停车提示。
-52. **Ask Maps 搜收藏**——问“Which spots saved in my lists have availability for five people in the next 30 minutes?”，它会跨清单查实时余位。
-53. **导航中问 Gemini**——开车、走路或骑车时说“OK Google, what neighborhood am I in?”或“What are top-rated restaurants nearby?”。
-54. **预算内比行程**——给每日或总花费上限，让它并排比较两种玩法，提示词：“Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.”
-55. **追问机票价格**——在 AI Mode 说“track these flight prices for me”，价格变化会发邮件通知。
-56. **Google Photos Video Remix**——在 Create 标签里给日常片段加电影感打光、换背景，或套水彩、速写本、油画效果。
-57. **Google Photos video maker**——挑照片和片段、选模板，按配乐节拍自动卡点生成集锦。
-58. **Ask Photos 修图**——用一句话描述想要的修改，例如“make it better”或“remove the reflections and open my eyes”。
-59. **Google Photos 2026 Recap**——在应用顶部打开年度回顾，可换图、隐藏照片、选配乐后再分享。
-60. **Nano Banana 生成个人图像**——接入 Personal Intelligence 后可引用偏好与相册，提示词：“Create a picture of my desert island essentials.”。
-61. **Nano Banana 3 局部改图**——只改图中一件外套、招牌或商品，其余保持不变；可按十六进制色号改色，或生成透明底贴纸。
-62. **Ask Family Link**——在 Family Link 应用里对话调整孩子设备设置，例如“Lock Alex’s phone for dinner”“Adjust downtime to 8 p.m.”“Grant 30 minutes of bonus screen time.”。
-63. **SynthID Detector**——上传图片、视频或音频，检测是否带有 Google 或合作方 AI 工具嵌入的 SynthID 水印。
-64. **自定义广告**——点开 Search、YouTube、Discover 广告的三点菜单查看广告主核验信息与“How this ad was made”，用 My Ad Center 管理广告偏好。
-65. **账号安全检查**——跑一遍两分钟的 Google Security Checkup，移除闲置第三方应用授权，并开启 passkeys。
-66. **识别广告骗局**——警惕好得不像真的的报价、核对网址，用三点菜单举报可疑广告；谷歌称去年 Gemini 帮助拦截了 99% 以上的违规广告。
-67. **Pixel 11 来电筛查**——陌生号码来电时点筛查，让 Gemini 自然对话问清来意，屏幕同步显示实时转录。
-68. **短信防诈骗**——安卓长按导航栏用 Circle to Search 圈出可疑短信，或用 Google 应用里的 Lens 识别截图，看 AI 概览再决定是否点链接。
-69. **Android 17 家长控制**——内置在系统设置里，用 PIN 码保护，可设每日屏幕时间、夜间停用时段、按分级过滤 Play 下载、限制特定应用。
-70. **恢复联系人**——最多添加 10 位亲友，手机丢失或被锁定时帮你确认身份，但他们无法访问账号和个人数据。
+**1. 简历要点改写**——在 Gemini 应用里贴入原始经历和目标岗位，把 `_____` 换成目标职位：
+
+```
+Act as a professional resume writer. Use my raw, unedited notes about my past work and turn it into four high-impact resume bullets for a _____ role. Start each bullet with a strong action verb. Keep the tone executive, clear, and ATS-friendly.
+```
+
+**2. Workspace 语音功能**——在 Gmail、Google Docs 和 Google Keep 里口述起草、抓取收件箱要点。
+
+**3. Meet 实时语音翻译**——由 Gemini 4 Live Translate 驱动，会议中支持 63 种语言的任意互译，可按个人语言开启口译音轨和字幕。
+
+**4. Sheets 批量填表**——`Fill with Gemini` 与 `=AI` 函数单次最多处理 3,000 个单元格，附单元格级网页来源引用。
+
+**5. Docs 与 Drive 原生 Markdown**——直接预览、编辑、协作 `.md` 文件，保留实时批注与版本历史。
+
+**6. Chrome 桌面版 Skills**——把 Gemini in Chrome 聊天历史里的常用提示词存成一键技能，输入 `/` 或点 `+` 复跑。
+
+**7. Gmail 自然语言搜索**——在搜索栏直接提问得 AI 概览，长邮件线程可生成 AI 摘要，面向个人 Gmail 账号。
+
+**8. Meet 会后收尾**——“Take notes for me”默认输出一页 Quick notes，会后一键起草跟进邮件、把待办同步到 Google Tasks。
+
+**9. Google Vids 视频**——由 Omni 1.2 Flash 驱动，支持更长片段与 1080p 放大；到 2027 年 1 月 31 日，每月 AI 视频额度从 4 个提到 25 个。
+
+**10. Gemini notebooks**——在 Gemini 应用侧栏新建 notebook，把历史对话、PDF 和学习笔记收进同一个项目空间。
+
+**11. 迁移聊天历史**——在 Gemini import settings 复制内置偏好提示词到旧 AI 助手，再上传导出的 ZIP 包。
+
+**12. Gemini Live 摄像头**——对着说明书或报错灯号提问，可共享屏幕，也能把眼前商品整理成 Doc 或 Sheet。
+
+**13. Gemini Live 听简报**——问一句就听到当天邮件与日程摘要，也能语音搜索、归档、删除邮件：
+
+```
+What emails and events do I need to know about today?
+Are there any urgent emails from the kids’ school today?
+```
+
+**14. Pixel 主屏生成小组件**——长按主屏选 Widgets 再选 Create，描述想要的月度支出追踪、旅行倒计时等小组件。
+
+**15. Chrome 里 auto browse**——把订车位、改定期订单、规划假期这类多步网页任务交给它，敏感步骤会先要你确认。
+
+**16. Gemini Agent 标签页**——左侧菜单的新 Agent 标签把快问、长期计划和后台跑腿放进同一个连续对话，重要操作可语音或一键批准。
+
+**17. Rambler 去口癖**——回复短信或邮件时自动去掉“um”等填充词；限 Pixel 10、Pixel 11 与 motorola signature 27。
+
+**18. Search Live**——在 Google 应用点搜索栏下的 Live 图标实时语音对话，开摄像头可把步骤和附近店铺列到屏幕上。
+
+**19. AI Mode 持续追踪**——告诉它盯什么，比如难买的票、周末活动或降价，有变化时在 Google 应用推提醒。
+
+**20. Gemini Canvas**——把课堂 PDF 转抽认卡、把表格变报价计算器，或在对话旁直接改文案语气。
+
+**21. Gemini Notebook 录音**——手机端录音记讲座，笔记与来源放在一起，可随时引用和编辑。
+
+**22. Gemini Notebook 做课件**——把上传的资料转成幻灯片或有旁白的视频概览，渲染前可改大纲和视觉风格。
+
+**23. 交互式 3D 模型**——让 Gemini 把月相、分子结构或物理过程做成可旋转的交互模型。
+
+**24. Search 出题自测**——生成带解析的互动练习，原文举的是 SAT 词汇：
+
+```
+create a quiz with the most commonly tested vocab words to help me prep for the SAT.
+```
+
+**25. Circle to Search 多物体提问**——在安卓屏上圈出多个物体，一次提问：
+
+```
+what are all these fish, and how do they coexist?
+```
+
+**26. Google 翻译练口语**——在翻译应用点 practice 设定水平和目标；发音练习限美国与印度安卓端，支持英语、西班牙语和印地语。
+
+**27. Google Antigravity**——桌面端与 CLI 用新 Gemini 模型开发，远程代理在云端虚拟机独立跑任务，`/swarm` 协调多个并行代理。
+
+**28. 草图变应用**——手绘草图拍照上传 Gemini 应用，选 Canvas 后发一句即可生成可交互网页应用：
+
+```
+Can you code this app?
+```
+
+**29. Google AI Studio**——把提示词变成可上线应用，内置 Firebase 接数据库和鉴权；可用 Kotlin 与 Jetpack Compose 做原生安卓应用并在浏览器模拟器预览。
+
+**30. Project Genie**——用一段感官描述或一张照片生成可探索的世界，先用 Nano Banana 3 微调场景与角色：
+
+```
+an underwater scene with lots of coral
+```
+
+**31. Gemini Docs MCP + Agent Skills**——把编码代理连到实时 API 文档并注入当前 SDK 实践，4 月评测通过率 96.3%，每条正确答案 token 少 63%。
+
+**32. Gemini API 文件切片**——传入 PDF、Office 文档、音频或视频后只请求需要的页码、标签页、片段和图层，按检查部分计费。
+
+**33. Gemma 4 本地运行**——Apache 2.0 协议，E2B/E4B 跑在手机与树莓派，12B 需 16 GB 显存或统一内存，量化版 26B MoE 与 31B 面向消费级显卡。
+
+**34. Personal Intelligence**——自愿接入 Wallet、Drive 和 Photos 后，Gemini 与搜索 AI 模式可给出与个人财务、报税资料相关的回答。
+
+**35. Chrome 侧栏 Gemini**——点工具栏 Ask Gemini 图标，总结长页面步骤、比较商品或对照退货条款里的费用与期限。
+
+**36. Gmail 查订阅**——在 Gmail 侧栏让 Gemini 找出自动扣费的服务：
+
+```
+Find all recurring subscription receipts in my Gmail from the last 6 months. List the service, the monthly cost and the next renewal date.
+```
+
+**37. Google Lens 逛二手**——拍下二手衣物，直接问年代或设计师：
+
+```
+What decade is this sweater from?
+Can you tell me more about this designer?
+```
+
+**38. 预算内挑礼物**——给出对象描述、两三个爱好和金额上限：
+
+```
+Give me 5 creative gift ideas under $100 for an outdoorsy dad who has everything, and 5 thoughtful gift ideas under $100 for a mom who loves gardening and cozy weekends.
+```
+
+**39. Universal Cart**——把不同零售商看中的商品存进一个购物车，接收降价、补货和优惠码提醒，结账前用 Google Wallet 挑权益最好的卡。
+
+**40. Price Insights**——点开商品看跨店比价和当前价位判断，可开启 Track price 或让 Google 在降价时通知你。
+
+**41. Continued Conversation**——在 Google Home 应用打开后，Gemini for Home 接着上文回答，不必重复喊“Hey Google”：
+
+```
+Hey Google, what’s the news today?
+Tell me more about the second story.
+```
+
+**42. AI Mode 换软装**——上传房间照片问家具、墙色和布局建议：
+
+```
+Based on my living room, what kind of couch would you recommend? The wall is 84 inches wide.
+```
+
+**43. Gemini 造型师**——上传本人照片和看中衣物的截图，先看整套搭配效果，再让它换颜色。
+
+**44. Google Photos 数字衣橱**——自动把旧照片里的衣服编成衣橱，按品类筛选、拼搭配板，点“Try it on”虚拟试穿。
+
+**45. 厨房救急**——问食材替代品或剩菜改造，方括号里填冰箱里的三样食材：
+
+```
+I have leftover [ingredient 1], [ingredient 2], and [ingredient 3] in the fridge. Give me 3 easy, crowd-pleasing recipes I can make with that combination in under 30 minutes.
+```
+
+**46. Google Health Coach**——结合目标、日常、器械和伤病给健身睡眠建议；需 Google Health Premium 订阅，配合 Pixel Watch、Fitbit 或第三方设备。
+
+**47. YouTube 与 Ask Music**——按心情定制 YouTube 首页信息流，Ask YouTube 可生成每周播客摘要，Ask Music 推新歌。
+
+**48. AI Mode Canvas 排行程**——在 AI Mode 的加号菜单选 Canvas，写出同行人、预算、节奏和宠物友好需求，得到含航班、酒店和每日站点的草稿。
+
+**49. Intelligent Eyewear**——长按镜腿触控板说一句，就能听到 70 多种语言的实时翻译，也可语音设目的地听地图导航：
+
+```
+start live translation
+```
+
+**50. Google Flights 的 Flight Deals**——日期或目的地灵活时，描述想要的旅行：
+
+```
+week-long trip this winter to a city with great food, nonstop only.
+```
+
+**51. Ask Maps**——问实时问题，出发前还能看到天气与停车提示：
+
+```
+Is there a public tennis court with lights on that I can play at tonight?
+```
+
+**52. Ask Maps 搜收藏**——跨清单查实时余位：
+
+```
+Which spots saved in my lists have availability for five people in the next 30 minutes?
+```
+
+**53. 导航中问 Gemini**——开车、走路或骑车时直接问：
+
+```
+OK Google, what neighborhood am I in?
+What are top-rated restaurants nearby?
+```
+
+**54. 预算内比行程**——给每日或总花费上限，让它并排比较两种玩法：
+
+```
+Create a 5-day camping and national park itinerary in the Southwest for around $350 a day — and give me variations for a solo wellness retreat and for budget backpacking.
+```
+
+**55. 追问机票价格**——在 AI Mode 描述行程后让它盯票价，价格变化会发邮件通知：
+
+```
+track these flight prices for me.
+```
+
+**56. Google Photos Video Remix**——在 Create 标签里给日常片段加电影感打光、换背景，或套水彩、速写本、油画效果。
+
+**57. Google Photos video maker**——挑照片和片段、选模板，按配乐节拍自动卡点生成集锦。
+
+**58. Ask Photos 修图**——用一句话描述想要的修改：
+
+```
+make it better
+remove the reflections and open my eyes
+```
+
+**59. Google Photos 2026 Recap**——在应用顶部打开年度回顾，可换图、隐藏照片、选配乐后再分享。
+
+**60. Nano Banana 生成个人图像**——接入 Personal Intelligence 后可引用偏好与相册：
+
+```
+Create a picture of my desert island essentials.
+```
+
+**61. Nano Banana 3 局部改图**——只改图中一件外套、招牌或商品，其余保持不变；可按十六进制色号改色，或生成透明底贴纸。
+
+**62. Ask Family Link**——在 Family Link 应用里对话调整孩子设备设置：
+
+```
+Lock Alex’s phone for dinner.
+Adjust downtime to 8 p.m.
+Grant 30 minutes of bonus screen time.
+```
+
+**63. SynthID Detector**——上传图片、视频或音频，检测是否带有 Google 或合作方 AI 工具嵌入的 SynthID 水印。
+
+**64. 自定义广告**——点开 Search、YouTube、Discover 广告的三点菜单查看广告主核验信息与“How this ad was made”，用 My Ad Center 管理广告偏好。
+
+**65. 账号安全检查**——跑一遍两分钟的 Google Security Checkup，移除闲置第三方应用授权，并开启 passkeys。
+
+**66. 识别广告骗局**——警惕好得不像真的的报价、核对网址，用三点菜单举报可疑广告；谷歌称去年 Gemini 帮助拦截了 99% 以上的违规广告。
+
+**67. Pixel 11 来电筛查**——陌生号码来电时点筛查，让 Gemini 自然对话问清来意，屏幕同步显示实时转录。
+
+**68. 短信防诈骗**——安卓长按导航栏用 Circle to Search 圈出可疑短信，或用 Google 应用里的 Lens 识别截图，看 AI 概览再决定是否点链接。
+
+**69. Android 17 家长控制**——内置在系统设置里，用 PIN 码保护，可设每日屏幕时间、夜间停用时段、按分级过滤 Play 下载、限制特定应用。
+
+**70. 恢复联系人**——最多添加 10 位亲友，手机丢失或被锁定时帮你确认身份，但他们无法访问账号和个人数据。
 
 ## 参考资料
 
