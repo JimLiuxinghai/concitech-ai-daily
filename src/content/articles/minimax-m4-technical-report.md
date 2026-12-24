@@ -1,6 +1,6 @@
 ---
-title: MiniMax 发布 M4！2.74 万亿参数，SSD 接管 AI 长上下文
-description: MiniMax M4 技术报告披露稀疏注意力、SSD 缓存和 28 个领域专家的训练方案。权重发布仍在计划中。
+title: "MiniMax M4 技术报告解读：百万 token 上下文如何用 SSD 存储 KV 缓存"
+description: "MiniMax M4 的 MSA2 稀疏注意力减少了哪些缓存？MFlashKV 如何在 SSD 和 HBM 之间分配数据？从 2.74 万亿总参数到每个 token 激活 660 亿参数，拆解长上下文推理成本。"
 slug: minimax-m4-technical-report
 publishedAtCST: '2026-12-04T09:08:48+08:00'
 language: zh
@@ -12,11 +12,13 @@ cover: /article-covers/minimax-m4-technical-report.webp
 draft: false
 ---
 
-MiniMax 的新模型 M4 拥有 **2.74 万亿总参数**，每个 token 激活 **660 亿参数**，上下文窗口达到 **100 万 token**。这份 78 页技术报告的主线是算力约束。模型团队把架构、存储、芯片和训练方法放进同一张设计图。 [MiniMax M4 技术报告](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)
+MiniMax M4 如何容纳 100 万 token 的上下文？MSA2 先减少需要保留的 KV 缓存，MFlashKV 再把大部分缓存放进 SSD，把高速显存留给热点数据和索引。
+
+M4 有 **2.74 万亿总参数**，每个 token 激活 **660 亿参数**。这两个数字衡量模型规模和单次计算涉及的参数量。长对话还要计算另一笔开销。 [MiniMax M4 技术报告](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf)
 
 API 和 MiniMax Code 已提供 M4。GitHub 仓库的发布状态写着权重即将推出。模型权重的下载地址与许可条款以官方后续发布为准。 [官方发布说明](https://www.minimax.io/blog/m4) · [GitHub 仓库](https://github.com/MiniMax-AI/MiniMax-M4)
 
-## 100 万 token 的记忆，放在哪里？
+## MSA2 和 MFlashKV 如何分担显存压力？
 
 长对话、代码库和工具返回结果进入上下文后，模型需要保留注意力计算产生的 KV 缓存。上下文越长、并发请求越多，缓存消耗的高速显存 HBM 就越多。显存装不下，昂贵的计算芯片就难以发挥吞吐能力。
 
@@ -49,6 +51,8 @@ MiniMax 称，M4 早期版本还参与了强化学习数据构建、基础设施
 MiniMax 国际站公布的 API 价格是每百万输入 token **0.80 美元**、输出 **3.10 美元**、缓存输入 **0.05 美元**。不同平台和套餐的实际结算以对应价格页面为准。 [官方定价说明](https://www.minimax.io/blog/m4)
 
 M4 的技术报告展示了模型规模之外的一套工程选择。注意力机制决定哪些历史信息值得读取，缓存系统决定数据放在哪层存储，蒸馏决定多个专家的能力如何进入同一个模型。权重发布后的本地部署表现，还要看实际权重格式、推理框架和硬件配置。
+
+延伸阅读 · [Kimi Linear 减少 KV 缓存的另一条路线](https://ai.concitech.org/articles/kimi-linear-attention-kv-cache/)
 
 ## 参考资料
 

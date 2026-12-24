@@ -1,6 +1,6 @@
 ---
-title: "Paseo爆火：一个界面指挥Claude Code、Codex与Copilot"
-description: "Paseo为Claude Code、Codex、Copilot、OpenCode和Pi提供统一控制台。本文介绍本地Daemon、Agent交接、顾问模式、委员会模式、手机控制、安装方法与安全边界。"
+title: "Paseo 使用指南：如何统一管理 Claude Code、Codex 和 Copilot？"
+description: "Paseo 用本地 Daemon 连接桌面端、手机和 CLI。了解怎样切换编程智能体会话、管理工作区和终端，以及远程操作开发机时需要核对的权限。"
 slug: "paseo-multi-agent-control-plane"
 publishedAtCST: "2026-09-25T04:50:11+08:00"
 language: zh
@@ -11,7 +11,9 @@ wechatMediaId: "qwac_8j4kaaga6WV5YUa-ewCdQpRnH9zlut-90V9zBe-ZCEIt2OIfd_RGHFvTIzd
 draft: false
 ---
 
-Claude Code 负责方案，Codex 负责实现，Copilot 负责审查。这个工作流具备合理分工。交接过程充满复制粘贴。
+Paseo 把 Claude Code、Codex 和 GitHub Copilot 的会话放进同一个控制台。开发者可以在电脑上启动任务，用手机查看进度，再回到终端接手。
+
+假设 Claude Code 负责方案、Codex 写代码、Copilot 审查。切换工具只需几秒，交接时却得逐项确认。谁改了哪个文件？哪次测试失败了？
 
 方案、文件路径、失败尝试、约束条件散落于多个会话。开发者承担状态核对。Agent 数量影响控制成本。
 
@@ -23,7 +25,7 @@ Claude Code 负责方案，Codex 负责实现，Copilot 负责审查。这个工
 
 仓库数据记录了 18,440 Star 与 2,112 Fork。项目版本号是 v0.9.2，许可证是 Apache-2.0。
 
-## Paseo 是 Agent 控制台
+## Paseo 支持哪些编程智能体？
 
 Paseo 属于编排层。现有 Agent CLI 承担代码任务，Paseo 承担启动、监督、交接和展示。
 
@@ -134,6 +136,8 @@ Paseo 适合三类团队。
 Paseo 的目标是编码 Agent 的组织问题。代码生成能力来自 Agent，控制平面组织这些工具与任务。
 
 ---
+
+延伸阅读 · [Codex 工具与实践专题](https://concitech.org/topics/codex)
 
 ## 参考资料
 

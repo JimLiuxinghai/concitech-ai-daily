@@ -1,6 +1,6 @@
 ---
-title: '清华开源 OpenMAIC，3.5 万星标撕开教育 AI 的生死线'
-description: 'OpenMAIC 接收一个主题或一份材料，系统生成课件、测验、互动场景和多角色课堂。项目获得 3.5 万个 GitHub 星标。课程生产成本下坠，教育产品的竞争对象发生变化。'
+title: "OpenMAIC 是什么？清华开源 AI 课堂如何把 PDF 变成互动课件"
+description: "OpenMAIC 支持 AI 教师讲解、学生提问、白板演示和测验。了解 PPTX 与 HTML 导出的区别，以及用 Docker 或 Vercel 部署前需要准备什么。"
 slug: 'openmaic-ai-classroom'
 publishedAtCST: '2026-09-11T08:09:13+08:00'
 language: zh
@@ -11,21 +11,9 @@ wechatMediaId: 'qwac_8j4kaaga6WV5YUa-UJn2dWm0HA_CcZ_bwhD7hHSwvR6V5NwbRbc9va5Kx7u
 draft: false
 ---
 
-一个主题，一份 PDF，一间教室。
+OpenMAIC 是清华团队开源的多智能体课堂工具。给它一个主题和一份 PDF，它能生成一堂有讲解、白板和测验的互动课。学生可以中途提问，AI 教师和同学会参与讨论。
 
-OpenMAIC 接收前两个，系统生产第三个。
-
-老师讲课，同学插话，白板出现图形，测验打断讲解。学生提出问题，几名 AI 角色接住问题。课件支持 PPTX 导出，互动场景支持 HTML 导出。
-
-这玩意超出聊天框的边界。
-
-它像一套课堂生成器。
-
-一条 X 推文介绍了这个项目。推文数据包含 61 万次观看、4130 个点赞和 1108 次转发。文案宣告一批教育创业公司的死亡。
-
-这个判断有流量味道。我的判断降低戏剧感，保留疼痛感。
-
-教育公司存活。OpenMAIC 击穿了课程生产工具的价格地板。
+如果你要把课件带进教室继续编辑，可以导出 PPTX。想保留互动场景，可以选 HTML。对准备自建服务的老师来说，还有一笔需要单独考虑的开销——运行课堂所需的模型调用。
 
 ![OpenMAIC 项目视觉，图片来源 OpenMAIC GitHub 仓库](/article-images/openmaic-ai-classroom/official-banner.webp)
 
@@ -138,6 +126,8 @@ OpenMAIC 画出这条生死线。
 > / 作者，JimLiu
 >
 > / 投稿或爆料，请联系邮箱，wzglyay@virxact.com
+
+延伸阅读 · [多智能体应用与工具专题](https://concitech.org/topics/agents)
 
 ## 参考资料
 

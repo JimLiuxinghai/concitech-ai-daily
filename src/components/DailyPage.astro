@@ -39,13 +39,10 @@ const structuredData = {
     },
   },
 };
-const search = date === '2026-12-17' ? (isZh ? {
+const search = date === '2026-12-17' && isZh ? {
   title: 'Anthropic AI 猜想基金最高 1 亿美元，哪些发现有实验支持？',
   description: '12 月 17 日，Anthropic 开放 Claude Conjectures 目录和资助申请。数万个候选发现中，只有 4 项获得初步实验支持。'
-} : {
-  title: 'Claude Conjectures: Up to $100M for AI Research',
-  description: 'Anthropic opened its Claude Conjectures catalog on December 17. Only four of tens of thousands of candidate findings had preliminary lab support.'
-}) : entry.data;
+} : entry.data;
 ---
 
 <BaseLayout title={search.title} description={search.description} {language} {canonicalPath} {alternatePath} image={entry.data.cover} article {structuredData}>

@@ -1,8 +1,6 @@
 ---
-title: 谷歌教程让 Gemini 操作电脑！Cua Driver 后台点击，用户继续打字
-description: >-
-  Google AI Studio 教程介绍 Gemini 与 Cua Driver 的两种连接方式，覆盖 Antigravity MCP
-  和自建工具调用循环。
+title: "Gemini Computer Use 教程：用 Cua Driver 在后台操作电脑"
+description: "Gemini 如何在后台点击应用窗口，让你继续打字？对比 Antigravity MCP 和 Gemini Interactions API 两种接入方式，了解 Cua Driver 的窗口定位与兼容性限制。"
 slug: gemini-cua-driver-computer-use
 publishedAtCST: '2026-12-04T09:08:48+08:00'
 language: zh
@@ -14,13 +12,13 @@ cover: /article-covers/gemini-cua-driver-computer-use.webp
 draft: false
 ---
 
-AI 操作电脑，用户还能继续使用自己的键盘和鼠标吗？
+想让 Gemini 在后台操作一个应用，自己继续在另一个窗口打字？Cua Driver 可以把点击和输入发给指定窗口。前提是操作系统、应用和控件支持这种方式。
 
 Google AI Studio 的一篇教程给出了一个组合。**Gemini 负责理解任务和决定下一步，Cua Driver 负责读取窗口、点击控件和输入内容。** 教程提供 Antigravity 的 MCP 接入方式，也提供基于 Gemini Interactions API 的自建循环。 [Google AI Studio 教程](https://aistudio.google.com/learn/partner-cua-computer-use-gemini) · [Cua 的 Gemini 接入文档](https://cua.ai/docs/cua-driver/guides/gemini)
 
 教程中的后台操作指 Cua Driver 向指定应用窗口发送动作。用户正在使用的前台窗口可以继续接收键盘输入。能否保持后台取决于操作系统、应用和控件的支持情况。 [Cua Driver 工作机制](https://github.com/trycua/cua/blob/main/docs/content/docs/cua-driver/concepts/how-cua-driver-works.mdx)
 
-## 模型怎样操作一个窗口？
+## Gemini 和 Cua Driver 如何定位窗口与控件？
 
 常见的工作过程包含四步。
 
@@ -59,6 +57,8 @@ Antigravity 支持本地 MCP 服务器。Cua Driver 提供 MCP 接口，Gemini �
 桌面权限给了工具读取窗口和执行输入的能力。任务设置需要匹配实际用途。录入一张表和提交一笔订单属于不同操作，执行结果都需要可见的状态反馈。接口能发出点击，任务是否完成还要看应用的响应。
 
 这套组合让模型有了面向原生桌面软件的操作入口。对开发者来说，关键工作转向任务设计、工具选择、状态反馈和结果核对。
+
+延伸阅读 · [Vercel agent-desktop 如何通过无障碍树操作桌面应用](https://ai.concitech.org/articles/vercel-agent-desktop-accessibility-tree/)
 
 ## 参考资料
 

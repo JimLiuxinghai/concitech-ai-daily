@@ -29,10 +29,7 @@ const structuredData = {
 };
 const cua = entry.data.slug === 'gemini-cua-driver-computer-use';
 const alternatePath = cua ? '/en/articles/gemini-cua-driver-computer-use/' : undefined;
-const search = cua ? {
-  title: 'Gemini Computer Use 与 Cua Driver 如何接入 MCP 和自建循环',
-  description: '对比 Antigravity MCP 和 Gemini Interactions API 两种接入路径，了解 Cua Driver 如何在后台操作窗口、刷新快照，以及哪些情况会影响前台输入。'
-} : entry.data.slug === 'deepseek-harness-vs-pi' ? {
+const search = entry.data.slug === 'deepseek-harness-vs-pi' ? {
   title: 'DeepSeek Harness vs Pi 实测对比，如何选择 Agent 框架？',
   description: '从模型接入、工具扩展、运行时控制和安全边界对比 DeepSeek Harness 与 Pi，结合实测分析两种架构的取舍。'
 } : entry.data;

@@ -1,6 +1,6 @@
 ---
-title: "ChatGPT Images 2.5 让修图变成了对话"
-description: "Images 2.5 提升参考图保真、局部编辑和多轮一致性。Sketch、图片批注和提示词分享带来一套视觉版本工作流。"
+title: "ChatGPT Images 2.5 更新：多轮修图如何保持人物和构图一致？"
+description: "从人像换装到系列插图，了解 ChatGPT Images 2.5 对参考图保真度、光照和纹理的改进，以及多轮编辑时如何核对人物、文字和构图。"
 slug: "chatgpt-images-2-5-visual-version-control"
 publishedAtCST: "2026-09-09T09:49:42+08:00"
 language: zh
@@ -11,21 +11,9 @@ wechatMediaId: "qwac_8j4kaaga6WV5YUa-UAu6YhLUX_KB3V0khXkuzqxyx4imMViXo3M0lBfoF8k
 draft: false
 ---
 
-一个数字让我愣了一下。
+用 ChatGPT Images 2.5 给一张人像换衣服，怎样判断改图是否成功？把原图和新图并排放好，先看脸、背景和构图。衣服换对了，人物却变了，下一张系列插图就很难沿用。
 
-ChatGPT Images 和 GPT-Image API 的一周图片产量超过 30 亿张。
-
-30 亿张是什么概念？
-
-同一个生成入口承载人类互联网的一大块视觉内容。表情包、产品图、海报、头像、课程插图、社交媒体素材占据这条管道。
-
-这个节点迎来 ChatGPT Images 2.5。发布页强调画质、编辑和速度。自然光照获得改善，纹理获得丰富度，参考照片中的人物与物体获得保真度，生成延迟降幅上限为 50%。
-
-这些描述听着像一次标准升级。
-
-我读完发布页和系统卡，脑子里留下的词是版本。
-
-图片生成获得版本。
+这次更新改善了参考图中人物和物体的保真度，也调整了光照与纹理。发布页称生成延迟最多降低 50%。对需要反复改稿的人来说，最值得检验的是每次修改能保留多少已经确认的细节。
 
 ![ChatGPT Images 2.5 视觉编辑封面](/article-images/chatgpt-images-2-5-visual-version-control/cover.webp)
 
@@ -130,6 +118,8 @@ Images 2.5 的核心是修改成本、状态保持和创意配方复用。单张
 门后的机器获得新身份。
 
 它是一块交谈画布。
+
+延伸阅读 · [多轮编辑视频时，Gemini Omni 如何处理修改要求](https://ai.concitech.org/articles/gemini-omni-1-2-flash-video-editing/)
 
 ## 参考资料
 
